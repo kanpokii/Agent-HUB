@@ -6,8 +6,6 @@ Each agent is a little 3D blob with its own face, colour, job and personality. C
 
 ![Agent Hub demo](images/demo.gif)
 
-> Built with Claude. I designed the agents, the features and how the team works together, tested it every day and kept improving it. Claude wrote the code.
-
 ## Meet the team
 
 | | Agent | Role | What they do |
@@ -82,6 +80,10 @@ Requires a Claude plan with artifacts and the Claude desktop app. Platform featu
 - More shapes, faces and little animations.
 
 Pull requests and forks are welcome.
+
+## Credits
+
+I designed the agents, features and workflows and tested every version. The code was written with Claude.
 
 ## License
 
